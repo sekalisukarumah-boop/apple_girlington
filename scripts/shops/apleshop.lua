@@ -24,9 +24,9 @@ function AppleShop:init()
     self.sell_options_text.weapons = "What WEAPON will you give me?"
     self.sell_options_text.armors = "What ARMOR will you give me?"
     self.sell_options_text.storage = "Alright, give me an ITEM."
-    self.background = "shops/bg_apple"
+    self.background = "ui/shop/bg_apple"
     self.shop_music = "mus_apple_shop"
-    self.shopkeeper:setActor("")
+    self.shopkeeper:setActor("dummy")
 end
 
 function AppleShop:startTalk(dialogue)
