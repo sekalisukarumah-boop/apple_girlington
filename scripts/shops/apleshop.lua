@@ -49,4 +49,6 @@ function AppleShop:startTalk(dialogue)
     end
 end
 
+
+
 return AppleShop
