@@ -3,7 +3,7 @@ local AppleShop, super = Class(Shop, "aple_shop")
 
 function AppleShop:init()
     super.init(self)
-    self.encounter_text = "* "
+    self.encounter_text = "[emote:idle]* This is dummy text"
     self.shop_text = "* "
     self.leaving_text = "* "
     self.buy_menu_text = "Checking out the wares?"

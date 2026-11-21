@@ -15,7 +15,28 @@ function Girlington:init()
     -- The path to the shopkeeper sprites
     self.path = "shopkeepers/apple"
     -- The default animation to use
-    self.default = "talk"
+    self.default = "default"
+    self.voice = "apple_3"
+
+    self.talk_sprites = {
+        ["talk"] = 0.125,
+    }
+
+
+
+end
+
+function Girlington:onTalkStart(text, sprite)
+    if sprite.sprite == "idle" then
+      sprite:setSprite("talk")
+    
+    end
+end
+
+function Girlington:onTalkEnd(text, sprite)
+    if sprite.sprite == "talk" then
+        sprite:setAnimation("idle")
+    end
 end
 
 return Girlington
