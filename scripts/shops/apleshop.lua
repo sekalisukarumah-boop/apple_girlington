@@ -3,7 +3,7 @@ local AppleShop, super = Class(Shop, "aple_shop")
 
 function AppleShop:init()
     super.init(self)
-    self.encounter_text = "* "
+    self.encounter_text = "[emote:idle]* This is dummy text"
     self.shop_text = "* "
     self.leaving_text = "* "
     self.buy_menu_text = "Checking out the wares?"
@@ -26,7 +26,9 @@ function AppleShop:init()
     self.sell_options_text.storage = "Alright, give me an ITEM."
     self.background = "ui/shop/bg_apple"
     self.shop_music = "mus_apple_shop"
-    self.shopkeeper:setActor("dummy")
+    self.shopkeeper:setActor("girlington")
+
+    self:registerItem("apple_cider")
 end
 
 function AppleShop:startTalk(dialogue)
