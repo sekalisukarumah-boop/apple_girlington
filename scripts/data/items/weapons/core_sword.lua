@@ -1,17 +1,16 @@
-local item, super = HookSystem.hookScript("wood_blade")
+local item, super = Class(HealItem, "core_sword")
 
 function item:init()
     super.init(self)
-    -- Equippable characters (default true for armors, false for weapons)
-    TableUtils.merge(self.can_equip, {
-        aj = true
-    }, true)
+    -- Display name
+        self.name = "CoreSword"
+    self.type = "weapon"
 
-    -- Character reactions
-    TableUtils.merge(self.reactions, {
-        zenore = "no i'd probably burn it plus its yours Kris",
-        aj = "A bit big for me but ok!"
-    }, true)
+    self.reactions = {
+        susie = "What's this!? A CHOPSTICK?",
+        ralsei = "That's yours, Kris...",
+        noelle = "(It has bite marks...)",
+    }
 end
 
 return item

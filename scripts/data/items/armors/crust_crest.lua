@@ -1,10 +1,10 @@
-local item, super = Class(Item, "amber_card")
+local item, super = Class(Item, "crust_crest")
 
 function item:init()
     super.init(self)
 
     -- Display name
-    self.name = "Amber Card"
+    self.name = "CrustCrest"
 
     -- Item type (item, key, weapon, armor)
     self.type = "armor"
