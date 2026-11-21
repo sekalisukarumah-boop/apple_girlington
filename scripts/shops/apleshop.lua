@@ -28,7 +28,10 @@ function AppleShop:init()
     self.shop_music = "mus_apple_shop"
     self.shopkeeper:setActor("girlington")
 
+    self:registerItem("crisp_apple")
     self:registerItem("apple_cider")
+    self:registerItem("core_sword")
+    self:registerItem("crust_crest")
 end
 
 function AppleShop:startTalk(dialogue)

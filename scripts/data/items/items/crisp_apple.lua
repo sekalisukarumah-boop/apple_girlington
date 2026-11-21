@@ -3,9 +3,9 @@ local item, super = Class(HealItem, "crisp_apple")
 function item:init()
     super.init(self)
     -- Display name
-        self.name = "Crisp Apple"
+        self.name = "CrispApple"
     -- Name displayed when used in battle (optional)
-    self.use_name = nil
+    self.use_name = "CRISP APPLE""
 
     -- Item type (item, key, weapon, armor)
     self.type = "item"
@@ -21,7 +21,7 @@ function item:init()
     -- Battle description
     self.effect = "Heals\n" .. self.heal_amount .. "HP"
     -- Shop description
-    self.shop = "Crispy Apple\nthat heals\n" .. self.heal_amount .. "HP"
+    self.shop = "Crispy apple\nthat heals\n" .. self.heal_amount .. "HP"
     -- Menu description
         self.description = "Heals " .. self.heal_amount .. " HP. A shining red apple."
 
