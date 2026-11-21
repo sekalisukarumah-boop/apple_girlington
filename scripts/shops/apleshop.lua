@@ -49,11 +49,4 @@ function AppleShop:startTalk(dialogue)
     end
 end
 
-function AppleShop:update()
-    super.update(self)
-    if (self.background_sprite ~= nil) then
-    self.background_sprite:setScale(1, 1)
-    end
-end
-
 return AppleShop
