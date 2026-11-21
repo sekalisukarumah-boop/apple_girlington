@@ -27,6 +27,8 @@ function AppleShop:init()
     self.background = "ui/shop/bg_apple"
     self.shop_music = "mus_apple_shop"
     self.shopkeeper:setActor("girlington")
+
+    self:registerItem("apple_cider")
 end
 
 function AppleShop:startTalk(dialogue)
