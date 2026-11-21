@@ -16,7 +16,7 @@ function item:init()
     self.description = "A wooden practice blade with a carbon-\nreinforced core."
 
     -- Default shop price (sell price is halved)
-    self.price = 60
+    self.price = 450
     -- Whether the item can be sold
     self.can_sell = true
 
