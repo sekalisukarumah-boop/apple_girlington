@@ -52,7 +52,7 @@ function item:init()
     self.reactions = {
         susie = "Yeahh!! That's good!",
         ralsei = {
-            ralsei = "Yummy apple!",
+            ralsei = "What a yummy apple!",
             susie = "Hey, feed ME!!!"
         },
         noelle = "Very crunchy!"

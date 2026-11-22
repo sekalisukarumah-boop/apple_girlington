@@ -52,12 +52,12 @@ function item:init()
 
     -- Character reactions (key = party member id)
     self.reactions = {
-        susie = "Mmmm, Half liquid apple!",
+        susie = "Fancy apple juice? I'm not complaining!",
         ralsei = {
-            ralsei = "Yummy apple!",
-            susie = "Hey, feed ME!!!"
+            ralsei = "Mmm, tastes like autumn!",
+            susie = "Give it here!!"
         },
-        noelle = "Kris stop looking at me like that..."
+        noelle = "Kris, stop looking at me like that..."
     }
 end
 

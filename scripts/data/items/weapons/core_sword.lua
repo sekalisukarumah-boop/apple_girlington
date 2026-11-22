@@ -45,10 +45,10 @@ function item:init()
     self.reactions = {
         susie = {
             susie = "Can I eat it?",
-            ralsei = "Susie thats a weapon."
+            ralsei = "Susie, that's a weapon."
         },
-        ralsei = "Kris it's a bit... sticky.",
-        noelle = "Kris, this is an apple core",
+        ralsei = "It's a bit... sticky.",
+        noelle = "Kris, this is an apple core.",
     }
 end
 function item:convertToLightEquip(chara)

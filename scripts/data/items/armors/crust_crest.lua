@@ -46,7 +46,7 @@ function item:init()
 
     -- Character reactions
     self.reactions = {
-        susie = "SICK, Tatoos!",
+        susie = "SICK, tattoos!",
         ralsei = "I feel stronger!",
         noelle = "Please tell me this washes off...",
     }
