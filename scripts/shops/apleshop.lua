@@ -3,7 +3,7 @@ local AppleShop, super = Class(Shop, "aple_shop")
 
 function AppleShop:init()
     super.init(self)
-    
+
      -- text :p
     self.encounter_text = "* Oh![wait:2] Customers![wait:5]\n* Step right up and\n try everything in sight!"
     self.shop_text = "* Don't just\nstare!"
@@ -41,6 +41,11 @@ function AppleShop:init()
     self.sell_no_storage_text = "That's empty."
     -- Shown when you enter the talk menu.
     self.talk_text = "...What do\nyou want?"
+
+    self.sell_options_text["items"]   = "Hm,\nhow interesting."
+    self.sell_options_text["weapons"] = "Hm,\nhow interesting."
+    self.sell_options_text["armors"]  = "Hm,\nhow interesting."
+    self.sell_options_text["storage"] = "Hm,\nhow interesting."
 
     self.background = "ui/shop/bg_apple"
     self.shop_music = "mus_apple_shop"
