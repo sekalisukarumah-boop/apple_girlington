@@ -14,12 +14,12 @@ function item:init()
     -- Battle description
     self.effect = ""
     -- Shop description
-    self.shop = "Defensive\ncharm"
+    self.shop = "Apple pie\ncrust"
     -- Menu description
-    self.description = "A thin square charm that sticks\nto you, increasing defense."
+    self.description = "Crest made of apple pie\nmagically protects the wearer."
 
     -- Default shop price (sell price is halved)
-    self.price = 100
+    self.price = 360
     -- Whether the item can be sold
     self.can_sell = true
 
@@ -34,7 +34,8 @@ function item:init()
 
     -- Equip bonuses (for weapons and armor)
     self.bonuses = {
-        defense = 1,
+        defense = 8,
+        magic = 4,
     }
     -- Bonus name and icon (displayed in equip menu)
     self.bonus_name = nil
@@ -45,9 +46,9 @@ function item:init()
 
     -- Character reactions
     self.reactions = {
-        susie = "... better than nothing.",
-        ralsei = "It's sticky, huh, Kris...",
-        noelle = "It's like a name-tag!",
+        susie = "SICK, Tatoos!",
+        ralsei = "I feel stronger!",
+        noelle = "Please tell me this washes off...",
     }
 end
 

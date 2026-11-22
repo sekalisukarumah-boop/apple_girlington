@@ -6,31 +6,59 @@ function item:init()
     -- Display name
     self.name = "AppleCider"
     -- Name displayed when used in battle (optional)
-    self.use_name = "APPLE CIDER"
+    self.use_name = nil
 
     -- Item type (item, key, weapon, armor)
     self.type = "item"
     -- Item icon (for equipment)
     self.icon = nil
+    -- Amount healed (HealItem variable)
+        self.heal_amount = 140
+        self.heal_amounts = {
+        ["susie"] = 180
+    }
     -- Whether this item is for the light world
     self.light = false
 
     -- Battle description
-    self.effect = "Useless"
+    self.effect = "Heals\n" .. self.heal_amount .. "HP"
     -- Shop description
-    self.shop = "Useless"
+    self.shop = "Apple cider\nheals\n" .. self.heal_amount .. "HP"
     -- Menu description
-    self.description = "Heals [HP here]. Made by apples, for apples, of apples."
+    self.description = "Heals " .. self.heal_amount .. " HP. Made by apples, for apples, of apples."
 
     -- Default shop price (sell price is halved)
-    self.price = 0
+    self.price = 400
     -- Whether the item can be sold
-    self.can_sell = false
+    self.can_sell = true
 
-    -- Consumable target mode (ally, party, enemy, enemies, or none)
-    self.target = "none"
+ -- Consumable target mode (ally, party, enemy, enemies, or none)
+    self.target = "ally"
     -- Where this item can be used (world, battle, all, or none)
-    self.usable_in = "none"
+    self.usable_in = "all"
+    -- Item this item will get turned into when consumed
+    self.result_item = nil
+    -- Will this item be instantly consumed in battles?
+    self.instant = false
+
+    -- Equip bonuses (for weapons and armor)
+    self.bonuses = {}
+    -- Bonus name and icon (displayed in equip menu)
+    self.bonus_name = nil
+    self.bonus_icon = nil
+
+    -- Equippable characters (default true for armors, false for weapons)
+    self.can_equip = {}
+
+    -- Character reactions (key = party member id)
+    self.reactions = {
+        susie = "Mmmm, Half liquid apple!",
+        ralsei = {
+            ralsei = "Yummy apple!",
+            susie = "Hey, feed ME!!!"
+        },
+        noelle = "Kris stop looking at me like that..."
+    }
 end
 
 return item
