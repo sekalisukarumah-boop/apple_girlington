@@ -10,7 +10,7 @@ function Girlington:init()
     -- The sprites dimensions
     -- The shop uses this to know where to place the shopkeeper
     self.width = 155
-    self.height = 109
+    self.height = 111
 
     -- The path to the shopkeeper sprites
     self.path = "shopkeepers/apple"
@@ -22,6 +22,20 @@ function Girlington:init()
         ["talk"] = 0.125,
     }
 
+        self.animations = {
+        ["idle"] = {"idle", function(sprite, wait)
+            while true do
+                sprite:setFrame(1)
+                wait(2)
+                sprite:setFrame(2)
+                wait(3/30)
+                sprite:setFrame(3)
+                wait(3/30)
+                sprite:setFrame(2)
+                wait(3/30)
+            end
+        end}
+    }
 
 
 end
