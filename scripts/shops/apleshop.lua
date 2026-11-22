@@ -3,27 +3,45 @@ local AppleShop, super = Class(Shop, "aple_shop")
 
 function AppleShop:init()
     super.init(self)
-    self.encounter_text = "[emote:flustered]* This is dummy text"
-    self.shop_text = "* A certain fluffy boy needs to supply me with things to say..."
-    self.leaving_text = "* "
-    self.buy_menu_text = "Checking out the wares?"
-    self.buy_confirmation_text = "Only for %s"
-    self.buy_refuse_text = "What my stuff not good enough?"
-    self.buy_text = "Thanks for that. "
-    self.buy_storage_text = "Thanks, it'll be in your STORAGE."
-    self.buy_too_expensive_text = "Not enough money."
-    self.sell_no_price_text = "Y'think I want that?"
-    self.sell_menu_text = "What junk do you have?"
-    self.sell_nothing_text = "Im not buying nothing."
-    self.sell_refuse_text = "No?"
-    self.sell_text = "Thanks for that."
-    self.sell_no_storage_text = "You don't have anything \nto sell"
-    self.sell_everything_text = "That's it for that."
-    self.talk_text = "Not like time matters here"
-    self.sell_options_text.items = "Alright, give me an ITEM."
-    self.sell_options_text.weapons = "What WEAPON will you give me?"
-    self.sell_options_text.armors = "What ARMOR will you give me?"
-    self.sell_options_text.storage = "Alright, give me an ITEM."
+    
+     -- text :p
+    self.encounter_text = "* Oh![wait:2] Customers![wait:5]\n* Step right up and\n try everything in sight!"
+    self.shop_text = "* Don't just\nstare!"
+    self.leaving_text = "* Leaving ALREADY?![wait:5]\n* Fine![wait:2] Tell everyone\n my apples are great!"
+
+    -- Shown when you're in the BUY menu
+    self.buy_menu_text = "Everything you could\npossibly want!"
+    -- Shown when you're about to buy something.
+    self.buy_confirmation_text = "Fork it over\nfor %s ?"
+    -- Shown when you refuse to buy something
+    self.buy_refuse_text = "You HAVE\nto try one!"
+    -- Shown when you buy something
+    self.buy_text = "Good taste\nyou have!"
+    -- Shown when you buy something and it goes in your storage
+    self.buy_storage_text = "Right into\nyour storage."
+    -- Shown when you don't have enough money to buy something
+    self.buy_too_expensive_text = "Not enough money!?"
+    -- Shown when you don't have enough space to buy something.
+    self.buy_no_space_text = "Empty your\npockets!\nMake room!"
+    -- Shown when you sold everything
+    self.sell_everything_text = "You're\ncleaned out!"
+    -- Shown when something doesn't have a sell price
+    self.sell_no_price_text = "Ew,[wait:5] keep\nthat junk\naway!"
+    -- Shown when you're in the SELL menu
+    self.sell_menu_text = "Got something\ngood to\nshow me?"
+    -- Shown when you try to sell an empty spot
+    self.sell_nothing_text = "That's\nliterally\nair."
+    -- Shown when you're about to sell something.
+    self.sell_confirmation_text = "Trade it\nfor %s ?"
+    -- Shown when you refuse to sell something
+    self.sell_refuse_text = "Changed your\nmind?"
+    -- Shown when you sell something
+    self.sell_text = "Ooo,\nthis for me?"
+    -- Shown when you have nothing in a storage
+    self.sell_no_storage_text = "That's empty."
+    -- Shown when you enter the talk menu.
+    self.talk_text = "...What do\nyou want?"
+
     self.background = "ui/shop/bg_apple"
     self.shop_music = "mus_apple_shop"
     self.shopkeeper:setActor("girlington")
