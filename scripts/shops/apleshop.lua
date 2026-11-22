@@ -42,10 +42,10 @@ function AppleShop:init()
     -- Shown when you enter the talk menu.
     self.talk_text = "...What do\nyou want?"
 
-    self.sell_options_text["items"]   = "Whaddya\nhave?"
-    self.sell_options_text["weapons"] = "Whaddya\nhave?"
-    self.sell_options_text["armors"]  = "Whaddya\nhave?"
-    self.sell_options_text["storage"] = "Whaddya\nhave?"
+    self.sell_options_text["items"]   = "Whaddya\ngot?"
+    self.sell_options_text["weapons"] = "Whaddya\ngot?"
+    self.sell_options_text["armors"]  = "Whaddya\ngot?"
+    self.sell_options_text["storage"] = "Whaddya\ngot?"
 
     self.background = "ui/shop/bg_apple"
     self.shop_music = "mus_apple_shop"
