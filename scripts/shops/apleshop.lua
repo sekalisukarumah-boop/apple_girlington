@@ -5,9 +5,9 @@ function AppleShop:init()
     super.init(self)
 
      -- text :p
-    self.encounter_text = "* Oh![wait:2] Customers![wait:5]\n* Step right up and\n try everything in sight!"
+    self.encounter_text = "* Oh![wait:2] Customers![wait:5]\n* Step right up and\ntry everything in sight!"
     self.shop_text = "* Don't just\nstare!"
-    self.leaving_text = "* Leaving ALREADY?![wait:5]\n* Fine![wait:2] Tell everyone\n my apples are great!"
+    self.leaving_text = "* Leaving ALREADY?![wait:5]\n* Fine![wait:2] Tell everyone\nmy apples are great!"
 
     -- Shown when you're in the BUY menu
     self.buy_menu_text = "Everything you could\npossibly want!"
