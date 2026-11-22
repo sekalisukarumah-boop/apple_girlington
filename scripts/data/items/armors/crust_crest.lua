@@ -16,7 +16,7 @@ function item:init()
     -- Shop description
     self.shop = "Apple pie\ncrust"
     -- Menu description
-    self.description = "Crest made of apple pie\nmagically protects the wearer."
+    self.description = "Crest made of apple pie.\nMagically protects the wearer."
 
     -- Default shop price (sell price is halved)
     self.price = 360

@@ -23,7 +23,7 @@ function item:init()
     -- Shop description
     self.shop = "Crispy apple\nthat heals\n" .. self.heal_amount .. "HP"
     -- Menu description
-        self.description = "Heals " .. self.heal_amount .. " HP. A shining red apple."
+        self.description = "A freshly-picked red apple.\nThe kind that crunches when bitten. +100 HP"
 
     -- Default shop price (sell price is halved)
         self.price = 350

@@ -13,7 +13,7 @@ function item:init()
     -- Shop description
     self.shop = ""
     -- Menu description
-    self.description = "A wooden practice blade with a carbon-\nreinforced core."
+    self.description = "Dummy text"
 
     -- Default shop price (sell price is halved)
     self.price = 450
