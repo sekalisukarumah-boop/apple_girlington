@@ -4,7 +4,7 @@ local AppleShop, super = Class(Shop, "aple_shop")
 function AppleShop:init()
     super.init(self)
     self.encounter_text = "[emote:idle]* This is dummy text"
-    self.shop_text = "* "
+    self.shop_text = "* A certain fluffy boy needs to supply me with things to say..."
     self.leaving_text = "* "
     self.buy_menu_text = "Checking out the wares?"
     self.buy_confirmation_text = "Only for %s"
