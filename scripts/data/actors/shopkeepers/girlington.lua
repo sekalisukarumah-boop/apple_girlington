@@ -20,6 +20,7 @@ function Girlington:init()
 
     self.talk_sprites = {
         ["talk"] = 0.125,
+        ["flustered_talk"] = 0.125,
     }
 
         self.animations = {
@@ -42,14 +43,17 @@ end
 
 function Girlington:onTalkStart(text, sprite)
     if sprite.sprite == "idle" then
-      sprite:setSprite("talk")
-    
+        sprite:setSprite("talk")
+    elseif sprite.sprite == "flustered" then
+        sprite:setSprite("flustered_talk")
     end
 end
 
 function Girlington:onTalkEnd(text, sprite)
     if sprite.sprite == "talk" then
         sprite:setAnimation("idle")
+    elseif sprite.sprite == "flustered_talk" then
+        sprite:setSprite("flustered")
     end
 end
 
