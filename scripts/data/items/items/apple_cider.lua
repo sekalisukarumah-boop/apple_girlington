@@ -6,7 +6,7 @@ function item:init()
     -- Display name
     self.name = "AppleCider"
     -- Name displayed when used in battle (optional)
-    self.use_name = nil
+    self.use_name = "APPLE CIDER"
 
     -- Item type (item, key, weapon, armor)
     self.type = "item"

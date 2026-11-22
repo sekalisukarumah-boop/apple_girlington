@@ -1,4 +1,4 @@
-local item, super = Class(HealItem, "core_sword")
+local item, super = Class(Item, "core_sword")
 
 function item:init()
     super.init(self)
