@@ -68,7 +68,6 @@ function AppleShop:postInit()
     super.postInit(self)
     local pie = Sprite("ui/shop/pie", 0, 0)
     self:addChild(pie)
-    self.pie = pie
     pie:setLayer(9999)
     pie:setScale(2)
 end
