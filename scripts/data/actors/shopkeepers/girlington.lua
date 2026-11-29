@@ -21,7 +21,7 @@ function Girlington:init()
     self.talk_sprites = {
         ["talk"] = 0.125,
         ["flustered_talk"] = 0.125,
-        ["angry_talk"] = 0.125,
+        ["angry_hair_bob_talk"] = 3/30,
     }
 
         self.animations = {
@@ -47,11 +47,15 @@ function Girlington:init()
                 wait(3/30)
             end
         end},
-        ["angry"] = {"angry", function(sprite, wait)
+        ["angry"] = {"angry_hair_bob", function(sprite, wait)
             while true do
                 sprite:setFrame(1)
                 wait(3/30)
                 sprite:setFrame(2)
+                wait(3/30)
+                sprite:setFrame(3)
+                wait(3/30)
+                sprite:setFrame(4)
                 wait(3/30)
             end
         end}
@@ -61,12 +65,12 @@ function Girlington:init()
 end
 
 function Girlington:onTalkStart(text, sprite)
-    if sprite.sprite == "idle" then
+    if sprite.sprite == "idle_tap" then
         sprite:setSprite("talk")
     elseif sprite.sprite == "flustered" then
         sprite:setSprite("flustered_talk")
-    elseif sprite.sprite == "angry" then
-        sprite:setSprite("angry_talk")
+    elseif sprite.sprite == "angry_hair_bob" then
+        sprite:setSprite("angry_hair_bob_talk")
     end
 end
 
@@ -75,7 +79,7 @@ function Girlington:onTalkEnd(text, sprite)
         sprite:setAnimation("idle")
     elseif sprite.sprite == "flustered_talk" then
         sprite:setSprite("flustered")
-    elseif sprite.sprite == "angry_talk" then
+    elseif sprite.sprite == "angry_hair_bob_talk" then
         sprite:setAnimation("angry")
     end
 end
