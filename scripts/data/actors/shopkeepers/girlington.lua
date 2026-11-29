@@ -22,6 +22,8 @@ function Girlington:init()
         ["talk"] = 0.125,
         ["flustered_talk"] = 0.125,
         ["angry_hair_bob_talk"] = 3/30,
+        ["shy_talk"] = 3/30,
+        ["shocked"] = 3/30,
     }
 
         self.animations = {
