@@ -25,7 +25,7 @@ function Girlington:init()
     }
 
         self.animations = {
-        ["idle"] = {"idle", function(sprite, wait)
+        ["idle"] = {"idle_tap", function(sprite, wait)
             while true do
                 sprite:setFrame(1)
                 wait(MathUtils.randomInt(1, 5))
@@ -33,7 +33,17 @@ function Girlington:init()
                 wait(3/30)
                 sprite:setFrame(3)
                 wait(3/30)
-                sprite:setFrame(2)
+                sprite:setFrame(4)
+                wait(3/30)
+                sprite:setFrame(5)
+                wait(3/30)
+                sprite:setFrame(6)
+                wait(3/30)
+                sprite:setFrame(7)
+                wait(3/30)
+                sprite:setFrame(8)
+                wait(3/30)
+                sprite:setFrame(9)
                 wait(3/30)
             end
         end},
