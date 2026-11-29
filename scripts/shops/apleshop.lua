@@ -64,6 +64,14 @@ function AppleShop:init()
     self:registerItem("crust_crest")
 end
 
+function AppleShop:postInit()
+    super.postInit(self)
+    local pie = Sprite("ui/shop/pie", 0, 0)
+    Game.stage:addChild(pie)
+    pie:setLayer(9999)
+    pie:setScale(2)
+end 
+
 function AppleShop:startTalk(dialogue)
     if dialogue == "About You" then
         self:startDialogue({
