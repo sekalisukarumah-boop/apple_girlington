@@ -40,7 +40,7 @@ function AppleShop:init()
     -- Shown when you have nothing in a storage
     self.sell_no_storage_text = "[emote:flustered]That's empty."
     -- Shown when you enter the talk menu.
-    self.talk_text = "[emote:flustered]...What do\nyou want?"
+    self.talk_text = "[emote:shy]...What do\nyou want?"
 
     self.sell_options_text["items"]   = "Whaddya\ngot?"
     self.sell_options_text["weapons"] = "Whaddya\ngot?"
@@ -68,15 +68,15 @@ function AppleShop:startTalk(dialogue)
     if dialogue == "About You" then
         self:startDialogue({
             "[emote:idle]* Me?[wait:5] Why,[wait:2] I'm the finest orchardist this side of the Dark World!",
-            "[emote:flustered]* Every crisp,[wait:2] juicy,[wait:2] radiant apple you see here was hand-picked by yours truly~",
+            "[emote:flustered]* Every crisp,[wait:2] juicy,[wait:2][wave]radiant[wave:0]  apple you see here was hand-picked by yours truly~",
             "[emote:idle]* You like the smell of the place,[wait:5] don't you?",
-            "[emote:flustered]* It's... \"too sweet\"?", 
+            "[emote:flustered]* It's...[wait:2] \"too sweet\"?", 
             "* Nothing can ever be too sweet!", 
-            "[emote:sweet]* Except me,[wait:6] I'm the sweetest!"
+            "[emote:wink]* Except me,[wait:6] I'm the sweetest!"
         })
     elseif dialogue == "Your Items" then
         self:startDialogue({
-            "[emote:idle]* You're eyeing the wares,[wait:2] aren't you?[wait:5] Smart choice!",
+            "[emote:idle]* You're eyeing the wares,[wait:2] arentcha?[wait:5] Smart choice!",
             "[emote:idle]* Crisp apples,[wait:2] hand-crafted cider,[wait:2] even weapons forged from the toughest seeds!",
             "* These are the only items you\nshould be buying,[wait:5] nothing from anyone else!",
             "[emote:sweet]* Mine taste the best,[wait:5] and will defend you from even the toughest of foes!",
@@ -84,7 +84,7 @@ function AppleShop:startTalk(dialogue)
         })
     elseif dialogue == "Lightners" then
         self:startDialogue({
-            "* Lightners! Very valuable costumers,[wait:5] wouldn't you say?",
+            "* Lightners! Very valuable custumers,[wait:5] wouldn't you say?",
             "[emote:shocked]* O-oh! You guys are the Lightners?", 
             "[emote:flustered]* I haven't heard anything bad about y'all!",
             "[emote:sweet]* As long as you buy my apples,[wait:5] I have nothing but compliments to say~",
@@ -93,7 +93,7 @@ function AppleShop:startTalk(dialogue)
     elseif dialogue == "Competition" then
         self:startDialogue({
             "[emote:flustered]* Competition?[wait:5] Ha![wait:2] As if anyone else could even start to make items as good as mine!",
-            "[emote:angrywaver]* Some pink-haired weirdo tried setting up a rival stand down the road...",
+            "[emote:sweet]* Some pink-haired weirdo tried setting up a rival stand down the road...",
             "[sound:wing][emote:angry]* NOBODY OUT-FRUITS APPLE GIRLINGTON!",
             "[emote:idle]* ...Not that I'm worried or anything.[wait:5] My apples are clearly superior~"
         })
@@ -105,7 +105,7 @@ function AppleShop:startTalk(dialogue)
             "* What does she have?[wait:7] Cold air and what?[wait:5][sound:wing][emote:angrywaver]\n* The smells of trampled wheat!?", 
             "[sound:wing][emote:idle]* ...Whatever.",
             "[emote:flustered]* Being mad ruins my complexion anwyay.",
-            "[emote:idle]* Let's just stick to talking about nice things,[wait:3] okay?~"
+            "[emote:wink]* Let's just stick to talking about nice things,[wait:3] okay?~"
         })
     end
 end

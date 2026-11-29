@@ -71,6 +71,8 @@ function Girlington:onTalkStart(text, sprite)
         sprite:setSprite("flustered_talk")
     elseif sprite.sprite == "angry_hair_bob" then
         sprite:setSprite("angry_hair_bob_talk")
+    elseif sprite.sprite == "shy" then
+        sprite:setSprite("shy_talk")
     end
 end
 
@@ -81,6 +83,8 @@ function Girlington:onTalkEnd(text, sprite)
         sprite:setSprite("flustered")
     elseif sprite.sprite == "angry_hair_bob_talk" then
         sprite:setAnimation("angry")
+    elseif sprite.sprite == "shy_talk" then
+        sprite:setAnimation("shy")
     end
 end
 
