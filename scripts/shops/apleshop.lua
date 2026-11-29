@@ -84,7 +84,7 @@ function AppleShop:startTalk(dialogue)
         })
     elseif dialogue == "Lightners" then
         self:startDialogue({
-            "* Lightners! Very valuable custumers,[wait:5] wouldn't you say?",
+            "* Lightners! Very valuable customers,[wait:5] wouldn't you say?",
             "[emote:shocked]* O-oh! You guys are the Lightners?", 
             "[emote:flustered]* I haven't heard anything bad about y'all!",
             "[emote:sweet]* As long as you buy my apples,[wait:5] I have nothing but compliments to say~",
