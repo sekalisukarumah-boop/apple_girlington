@@ -51,6 +51,13 @@ function AppleShop:init()
     self.shop_music = "mus_apple_shop"
     self.shopkeeper:setActor("girlington")
 
+    self:registerTalk("About You")
+    self:registerTalk("Lightners")
+    self:registerTalk("Your Items")
+    self:registerTalk("Competition")
+
+    self:registerTalkAfter("Rival?", 4, "talk_4", true)
+
     self:registerItem("crisp_apple")
     self:registerItem("apple_cider")
     self:registerItem("core_sword")
@@ -58,24 +65,52 @@ function AppleShop:init()
 end
 
 function AppleShop:startTalk(dialogue)
-    if dialogue == "a" then
+    if dialogue == "About You" then
         self:startDialogue({
-            "",
+            "[emote:idle]* Me?[wait:5] Why,[wait:2] I'm the finest orchardist this side of the Dark World!",
+            "[emote:flustered]* Every crisp,[wait:2] juicy,[wait:2] radiant apple you see here was hand-picked by yours truly~",
+            "[emote:idle]* You like the smell of the place,[wait:5] don't you?",
+            "[emote:flustered]* It's... \"too sweet\"?", 
+            "* Nothing can ever be too sweet!", 
+            "[emote:sweet]* Except me,[wait:6] I'm the sweetest!"
         })
-    elseif dialogue == "b" then
+    elseif dialogue == "Your Items" then
         self:startDialogue({
-            "",
+            "[emote:idle]* You're eyeing the wares,[wait:2] aren't you?[wait:5] Smart choice!",
+            "[emote:idle]* Crisp apples,[wait:2] hand-crafted cider,[wait:2] even weapons forged from the toughest seeds!",
+            "* These are the only items you\nshould be buying,[wait:5] nothing from anyone else!",
+            "[emote:sweet]* Mine taste the best,[wait:5] and will defend you from even the toughest of foes!",
+            "[emote:idle]* ...Hmph.[wait:5] Keep having a look around the shop~"
         })
-    elseif dialogue == "c" then
+    elseif dialogue == "Lightners" then
         self:startDialogue({
-            "",
+            "* Lightners! Very valuable costumers,[wait:5] wouldn't you say?",
+            "[emote:shocked]* O-oh! You guys are the Lightners?", 
+            "[emote:flustered]* I haven't heard anything bad about y'all!",
+            "[emote:sweet]* As long as you buy my apples,[wait:5] I have nothing but compliments to say~",
+            "[emote:idle]* Have a safe journey~",
         })
-    elseif dialogue == "d" then
+    elseif dialogue == "Competition" then
         self:startDialogue({
-            "",
+            "[emote:flustered]* Competition?[wait:5] Ha![wait:2] As if anyone else could even start to make items as good as mine!",
+            "[emote:angrywaver]* Some pink-haired weirdo tried setting up a rival stand down the road...",
+            "[sound:wing][emote:angry]* NOBODY OUT-FRUITS APPLE GIRLINGTON!",
+            "[emote:idle]* ...Not that I'm worried or anything.[wait:5] My apples are clearly superior~"
+        })
+    elseif dialogue == "Rival?" then
+        self:startDialogue({
+            "[sound:wing][emote:angry]* I SAID SHE'S NOT MY RIVAL!",
+            "[emote:angrywaver]* Just because she's all about peace and...[wait:5] \"nice views\" and...[wait:5] ugh,[wait:2] SO annoying...",
+            "[emote:sweet]* Isn't it a nice view here?", 
+            "* What does she have?[wait:7] Cold air and what?[wait:5][sound:wing][emote:angrywaver]\n* The smells of trampled wheat!?", 
+            "[sound:wing][emote:idle]* ...Whatever.",
+            "[emote:flustered]* Being mad ruins my complexion anwyay.",
+            "[emote:idle]* Let's just stick to talking about nice things,[wait:3] okay?~"
         })
     end
 end
+
+
 
 
 
