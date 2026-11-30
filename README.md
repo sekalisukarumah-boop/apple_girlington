@@ -4,16 +4,16 @@ ApplesOrchard v1.0 - an Apple Girlington library for the Kristal Engine, brought
 ## HOW TO USE<br>
 - To add a library, you need to have a `libraries` folder in your project's root directory. Then, just add the library's .zip file to the folder.
 ## CREDITS<br>
-- Idea for the library: Rose
-- Shopkeeper sprites: Piplup
-    - Shopkeeper sprite animation: Piplup, Fry
-- Shop background: Piplup, Fry
-- Dialogue: Rals
-    - Dialogue touchup: Piplup
-- Items: Zenore
-    - Item dialogue and text: Zenore, Piplup, Rals
-- Overworld sprites: Rose
+- Idea for the library: Weatherdoll
+- Shopkeeper sprites: PiplupRox
+    - Shopkeeper sprite animation: PiplupRox, Fryin'Mush
+- Shop background: PiplupRox, Fryin'Mush
+- Dialogue: Fluffy
+    - Dialogue touchup: PiplupRox
+- Items: DragonZenore
+    - Item dialogue and text: DragonZenore, PiplupRox, Fluffy
+- Overworld sprites: Weatherdoll
 - Music: Rose
-- Text blip: Pizza
-- Pasting in the shop boilerplate: Carsten
+- Text blip: RetroPizza
+- Pasting in the shop boilerplate: Carsten23455
 - Apple Girlington concept art which was extensively used as reference: Sylladexter (Marina)
