@@ -1,5 +1,6 @@
 # APPLE GIRLINGTON<br>
-
+ApplesOrchard v1.0 - an Apple Girlington library for the Kristal Engine, brought to you by Norbelle Team
+![ApplesOrchard logo. Basically says the same thing as the above text, anyway.](logo.png)
 ## HOW TO USE<br>
 - To add a library, you need to have a `libraries` folder in your project's root directory. Then, just add the library's .zip file to the folder.
 ## CREDITS<br>
