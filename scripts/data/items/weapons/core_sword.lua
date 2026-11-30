@@ -12,7 +12,7 @@ function item:init()
     -- Battle description
     self.effect = ""
     -- Shop description
-    self.shop = ""
+    self.shop = "Fibrous\nshortsword"
     -- Menu description
     self.description = "A sticky sword with seeds reinforcing its core"
 
