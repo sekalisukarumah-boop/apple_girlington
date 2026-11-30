@@ -1,4 +1,4 @@
-local item, super = Class(Item, "apple_cider")
+local item, super = Class(HealItem, "apple_cider")
 
 function item:init()
     super.init(self)
