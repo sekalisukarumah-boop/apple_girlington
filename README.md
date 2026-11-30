@@ -1,8 +1,8 @@
 # APPLE GIRLINGTON<br>
-<br>
-# HOW TO USE<br>
 
-# CREDITS<br>
+## HOW TO USE<br>
+- To add a library, you need to have a `libraries` folder in your project's root directory. Then, just add the library's .zip file to the folder.
+## CREDITS<br>
 - Idea for the library: Rose
 - Shopkeeper sprites: Piplup
 - Shopkeeper sprite animation: Piplup, Fry
