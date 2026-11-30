@@ -6,12 +6,12 @@ ApplesOrchard v1.0 - an Apple Girlington library for the Kristal Engine, brought
 ## CREDITS<br>
 - Idea for the library: Weatherdoll
 - Shopkeeper sprites: PiplupRox
-    - Shopkeeper sprite animation: PiplupRox, Flamasar
+- Shopkeeper sprite animation: PiplupRox, Flamasar
 - Shop background: PiplupRox, Flamasar
 - Dialogue: Fluffy
-    - Dialogue touchup: PiplupRox
+- Dialogue touchup: PiplupRox
 - Items: DragonZenore
-    - Item dialogue and text: DragonZenore, PiplupRox, Fluffy
+- Item dialogue and text: DragonZenore, PiplupRox, Fluffy
 - Overworld sprites: Weatherdoll
 - Music: Weatherdoll
 - Text blip: RetroPizza
