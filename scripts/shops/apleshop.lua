@@ -112,7 +112,7 @@ function AppleShop:startTalk(dialogue)
             "[emote:sweet]* Isn't it a nice view here?", 
             "* What does she have?[wait:7] Cold air and what?[wait:5][sound:wing][emote:angrywaver]\n* The smells of trampled wheat!?", 
             "[sound:wing][emote:idle]* ...Whatever.",
-            "[emote:flustered]* Being mad ruins my complexion anwyay.",
+            "[emote:flustered]* Being mad ruins my complexion anyway.",
             "[emote:wink]* Let's just stick to talking about nice things,[wait:3] okay?~"
         })
     end
