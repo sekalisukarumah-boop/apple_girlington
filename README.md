@@ -6,11 +6,12 @@ ApplesOrchard v1.0 - an Apple Girlington library for the Kristal Engine, brought
 ## CREDITS<br>
 - Idea for the library: Rose
 - Shopkeeper sprites: Piplup
-- Shopkeeper sprite animation: Piplup, Fry
+    - Shopkeeper sprite animation: Piplup, Fry
 - Shop background: Piplup, Fry
 - Dialogue: Rals
-- Dialogue touchup: Piplup
+    - Dialogue touchup: Piplup
 - Items: Zenore
+    - Item dialogue and text: Zenore, Piplup, Rals
 - Overworld sprites: Rose
 - Music: Rose
 - Text blip: Pizza
