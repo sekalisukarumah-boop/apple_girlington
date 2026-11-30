@@ -50,7 +50,7 @@ function item:init()
 
     -- Character reactions (key = party member id)
     self.reactions = {
-        susie = "Same texture as chips!",
+        susie = "*chomp*",
         ralsei = {
             ralsei = "What a loud crunch!",
             susie = "Heh, I can do it louder!"
