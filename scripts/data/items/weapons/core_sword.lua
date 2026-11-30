@@ -13,7 +13,7 @@ function item:init()
     -- Shop description
     self.shop = ""
     -- Menu description
-    self.description = "Dummy text"
+    self.description = "A sticky sword with seeds reinforcing its core"
 
     -- Default shop price (sell price is halved)
     self.price = 450
@@ -31,11 +31,12 @@ function item:init()
 
     -- Equip bonuses (for weapons and armor)
     self.bonuses = {
-        attack = 0,
+        attack = 12,
+        defense = -2,
     }
     -- Bonus name and icon (displayed in equip menu)
-    self.bonus_name = nil
-    self.bonus_icon = nil
+    self.bonus_name = "Stickiness UP"
+    self.bonus_icon = "ui/menu/icon/sticky"
 
     -- Equippable characters (default true for armors, false for weapons)
     self.can_equip = {

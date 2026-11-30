@@ -15,7 +15,7 @@ function item:init()
     self.description = "If only it was the whole thing."
 
     -- Light world check text
-    self.check = "Weapon 1 AT\n*If only it was the\nwhole thing."
+    self.check = "If only it was the\nwhole thing."
 
     -- Where this item can be used (world, battle, all, or none)
     self.usable_in = "all"
