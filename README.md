@@ -13,7 +13,7 @@ ApplesOrchard v1.0 - an Apple Girlington library for the Kristal Engine, brought
 - Items: DragonZenore
     - Item dialogue and text: DragonZenore, PiplupRox, Fluffy
 - Overworld sprites: Weatherdoll
-- Music: Rose
+- Music: Weatherdoll
 - Text blip: RetroPizza
 - Pasting in the shop boilerplate: Carsten23455
 - Apple Girlington concept art which was extensively used as reference: Sylladexter (Marina)
