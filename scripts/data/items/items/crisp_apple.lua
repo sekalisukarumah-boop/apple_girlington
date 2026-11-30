@@ -23,10 +23,10 @@ function item:init()
     -- Shop description
     self.shop = "Crispy apple\nthat heals\n" .. self.heal_amount .. "HP"
     -- Menu description
-        self.description = "A freshly-picked red apple.\nThe kind that crunches when bitten. +100 HP"
+    self.description = "A freshly-picked red apple.\nThe kind that crunches when bitten. +100 HP"
 
     -- Default shop price (sell price is halved)
-        self.price = 350
+    self.price = 240
     -- Whether the item can be sold
     self.can_sell = true
 
@@ -50,12 +50,12 @@ function item:init()
 
     -- Character reactions (key = party member id)
     self.reactions = {
-        susie = "Yeahh!! That's good!",
+        susie = "Same texture as crisps!",
         ralsei = {
-            ralsei = "What a yummy apple!",
-            susie = "Hey, feed ME!!!"
+            ralsei = "What a loud crunch!",
+            susie = "Heh, I can do it louder!"
         },
-        noelle = "Very crunchy!"
+        noelle = "Ow, my teeth!"
     }
 end
 
