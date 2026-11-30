@@ -32,7 +32,7 @@ function item:init()
 
     -- Equip bonuses (for weapons and armor)
     self.bonuses = {
-       attack = 12, 
+       attack = 12,
        defense = -2
     }
     -- Bonus name and icon (displayed in equip menu)
@@ -47,7 +47,7 @@ function item:init()
     self.reactions = {
         susie = {
             susie = "Can I eat it?",
-            ralsei = "Susie, its rotting."
+            ralsei = "Susie, it's rotting."
         },
         ralsei = "It's a bit... sticky.",
         noelle = "Kris, go plant this!",
