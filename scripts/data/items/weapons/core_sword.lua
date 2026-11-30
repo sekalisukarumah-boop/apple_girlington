@@ -3,7 +3,8 @@ local item, super = Class(Item, "core_sword")
 function item:init()
     super.init(self)
     -- Display name
-        self.name = "CoreSword"
+    self.name = "CoreSword"
+    -- Type
     self.type = "weapon"
     -- Item icon (for equipment)
     self.icon = "ui/menu/icon/sword"
@@ -31,8 +32,8 @@ function item:init()
 
     -- Equip bonuses (for weapons and armor)
     self.bonuses = {
-        attack = 12,
-        defense = -2,
+       attack = 12, 
+       defense = -2
     }
     -- Bonus name and icon (displayed in equip menu)
     self.bonus_name = "Stickiness UP"
@@ -46,10 +47,10 @@ function item:init()
     self.reactions = {
         susie = {
             susie = "Can I eat it?",
-            ralsei = "Susie, that's a weapon."
+            ralsei = "Susie, its rotting."
         },
         ralsei = "It's a bit... sticky.",
-        noelle = "Kris, this is an apple core.",
+        noelle = "Kris, go plant this!",
     }
 end
 function item:convertToLightEquip(chara)

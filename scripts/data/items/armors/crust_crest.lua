@@ -46,8 +46,13 @@ function item:init()
 
     -- Character reactions
     self.reactions = {
+<<<<<<< Updated upstream
         susie = "Sick, tattoos!",
         ralsei = "I feel stronger!",
+=======
+        susie = "SICK, tattoos!",
+        ralsei = "Is this edible?",
+>>>>>>> Stashed changes
         noelle = "Please tell me this washes off...",
     }
 end
