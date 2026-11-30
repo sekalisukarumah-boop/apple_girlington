@@ -8,6 +8,7 @@ ApplesOrchard v1.0 - an Apple Girlington library for the Kristal Engine, brought
 - Overworld shop sprites
 - Battle
     - Note: the battle will likely be made as an example project for Kristal using this library, rather than being part of the library.
+- Animated shop background
 ## HOW TO USE<br>
 
 - To add a library, you need to have a `libraries` folder in your project's root directory. Then, once you have downloaded this library, extract the contents, making sure the folder containing them is direct to the contents, with no nested folders. After this, just add the folder into your project's `libraries` folder! 
