@@ -1,19 +1,30 @@
 # APPLE GIRLINGTON<br>
 ApplesOrchard v1.0 - an Apple Girlington library for the Kristal Engine, brought to you by Norbelle Team<br>
 ![ApplesOrchard logo. Basically says the same thing as the above text, anyway.](logo.png)
+
 ## HOW TO USE<br>
-- To add a library, you need to have a `libraries` folder in your project's root directory. Then, just add the library's .zip file to the folder.
+
+- To add a library, you need to have a `libraries` folder in your project's root directory. Then, once you have downloaded this library, extract the contents, making sure the folder containing them is direct to the contents, with no nested folders. After this, just add the folder into your project's `libraries` folder! 
+
+- This library provides an actor for Apple Girlington, primarily used in her shop. The aim for this library was to add four items sold by Apple Girlington, and an extensive shop for her. In later patches, we may add a battle between the party and Apple Girlington. 
+
 ## CREDITS<br>
-- Idea for the library: Weatherdoll
-- Shopkeeper sprites: PiplupRox
-- Shopkeeper sprite animation: PiplupRox, Flamasar
-- Shop background: PiplupRox, Flamasar
-- Dialogue: Fluffy
-- Dialogue touchup: PiplupRox
+- Shop
+    - Shopkeeper sprites: PiplupRox
+        - Shopkeeper sprite animation: PiplupRox, Flamasar
+        - Apple Girlington concept art which was extensively used as reference: Sylladexter (Marina)
+    - Shop background: PiplupRox, Flamasar
+    - Dialogue: Fluffy
+        - Dialogue touchup: PiplupRox
+    - Pasting in the shop boilerplate: Carsten23455
+
 - Items: DragonZenore
-- Item dialogue and text: DragonZenore, PiplupRox, Fluffy
+    - Item Dialogue & Text: DragonZenore, PiplupRox, Fluffy
+
 - Overworld sprites: Weatherdoll
 - Music: Weatherdoll
-- Text blip: RetroPizza
+- VoiceBlip: RetroPizza
 - Pasting in the shop boilerplate: Carsten23455
 - Apple Girlington concept art which was extensively used as reference: Sylladexter (Marina)
+
+We hope this library fulfilled your needs!
