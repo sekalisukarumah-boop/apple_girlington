@@ -12,8 +12,6 @@ ApplesOrchard v1.0 - an Apple Girlington library for the Kristal Engine, brought
 
 - To add a library, you need to have a `libraries` folder in your project's root directory. Then, once you have downloaded this library, extract the contents, making sure the folder containing them is direct to the contents, with no nested folders. After this, just add the folder into your project's `libraries` folder! 
 
-- This library provides an actor for Apple Girlington, primarily used in her shop. The aim for this library was to add four items sold by Apple Girlington, and an extensive shop for her. In later patches, we may add a battle between the party and Apple Girlington. 
-
 ## CREDITS<br>
 - Idea for the library: Weatherdoll
 - Shop
@@ -28,4 +26,4 @@ ApplesOrchard v1.0 - an Apple Girlington library for the Kristal Engine, brought
     - Item dialogue and text: DragonZenore, PiplupRox, Fluffy
 - Overworld sprites: Weatherdoll
 - Music: Weatherdoll
-- Text blip: RetroPizza
+- Voice Blip: RetroPizza
