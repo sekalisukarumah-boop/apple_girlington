@@ -57,7 +57,7 @@ function item:init()
             ralsei = "Mmm, tastes like autumn!",
             susie = "Give it here!!"
         },
-        noelle = "Kris, stop looking at me like that..."
+        noelle = "Kris, don't look at me like that..."
     }
 end
 
