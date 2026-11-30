@@ -47,7 +47,7 @@ function item:init()
     self.reactions = {
         susie = {
             susie = "Can I eat it?",
-            ralsei = "Susie, it's rotting."
+            ralsei = "Susie, it's already browning."
         },
         ralsei = "It's a bit... sticky.",
         noelle = "Kris, go plant this!",
