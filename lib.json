@@ -3,11 +3,12 @@
     "version": "1.0.0",
     "engineVersion": "0.11.0-dev",
     "authors": [
-      "fluffyboy", 
       "Carsten23455", 
+      "Flamasar",
+      "fluffyboy", 
       "PiplupRox", 
       "RetroPizza",
       "Roseveil",
-      "Zenore"
+      "Zenore", 
     ]
     } 
