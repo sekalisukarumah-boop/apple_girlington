@@ -63,6 +63,10 @@ function Girlington:init()
         end}
     }
 
+    self.offsets = { 
+        ["shocked"]  = {-2, 3}
+    }
+
 
 end
 
